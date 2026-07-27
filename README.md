@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Mirror-Corporation">← Mirror Corporation</a> &nbsp;·&nbsp;
-  <a href="https://mirror-ai.app/matrix/">▶ live demo</a> &nbsp;·&nbsp;
+  <a href="https://mirror-ai.app/app/matrix/">▶ live demo</a> &nbsp;·&nbsp;
   <a href="https://github.com/Mirror-Corporation/manifesto">Manifesto</a>
 </p>
 
@@ -29,7 +29,7 @@
 <br/>
 
 > [!IMPORTANT]
-> Vladimir Tarasov is the **first publicly callable voice avatar of a person who died over a hundred years ago.** He picks up. He talks. He remembers his last visitor.
+> Vladimir Tarasov is a **publicly callable voice avatar of a merchant who died over a hundred years ago.** He picks up. He talks. He remembers his last visitor.
 
 <br/>
 
@@ -37,11 +37,11 @@
 
 ## TL;DR
 
-We took a Russian merchant who died **112 years ago**, reconstructed his voice from period sources, gave him biographical memory, and put a phone number on the wall of one of his buildings.
+We took a Russian merchant who died **112 years ago**, reconstructed his voice from period sources, gave him biographical memory, and put a QR code on the wall of one of his buildings — scan it, and the call opens right in the browser.
 
 Today, anyone in the world can call him. *He answers.* He remembers his last visitors. He talks about brick prices, the Taganrog winter of 1893, why he didn't build balconies — *"the wind tears them off, and a man falls. what good is a balcony to a dead man?"*
 
-Try it: **[mirror-ai.app/matrix/](https://mirror-ai.app/matrix/)**
+Try it: **[mirror-ai.app/app/matrix/](https://mirror-ai.app/app/matrix/)**
 
 <br/>
 
